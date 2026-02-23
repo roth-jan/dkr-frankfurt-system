@@ -1,0 +1,15 @@
+<Project Sdk="Microsoft.NET.Sdk.Web">
+
+  <PropertyGroup>
+    <TargetFramework>net8.0</TargetFramework>
+    <Nullable>enable</Nullable>
+    <ImplicitUsings>enable</ImplicitUsings>
+    <RootNamespace>DkrFrankfurt.Web</RootNamespace>
+  </PropertyGroup>
+
+  <ItemGroup>
+    <ProjectReference Include="..\DkrFrankfurt.Core\DkrFrankfurt.Core.csproj" />
+    <ProjectReference Include="..\DkrFrankfurt.Data\DkrFrankfurt.Data.csproj" />
+  </ItemGroup>
+
+</Project>
